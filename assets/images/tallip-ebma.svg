@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">EBMA for implicit offensive speech detection</title>
+  <desc id="desc">Original schematic based on the paper's abstract. EBMA uses BERT and knowledge graphs to extract semantic, emotional, metaphorical and ambiguity cues from Chinese comments.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="m1 0 5 3-5 3" fill="none" stroke="#64766b" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="720" height="360" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#243a35">
+    <text x="30" y="41" font-size="22" font-weight="bold">Reading implicit offense</text>
+    <text x="30" y="66" font-size="16" fill="#50635a">EBMA uses BERT and knowledge graphs to interpret indirect language.</text>
+    <rect x="190" y="94" width="302" height="204" rx="9" fill="#f0f5ed" stroke="#a8b8a7"/>
+    <text x="214" y="122" font-size="15" font-weight="bold" fill="#456654">EBMA · Four linguistic cues</text>
+    <g fill="#fff" stroke="#a8b8a7">
+      <rect x="211" y="145" width="122" height="49" rx="5"/><rect x="346" y="145" width="124" height="49" rx="5"/>
+      <rect x="211" y="208" width="122" height="49" rx="5"/><rect x="346" y="208" width="124" height="49" rx="5"/>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="272" y="176">Semantic</text><text x="408" y="176">Emotional</text>
+      <text x="272" y="239">Metaphorical</text><text x="408" y="239">Ambiguity</text>
+    </g>
+    <g fill="none" stroke="#64766b" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M141 193h39"/><path d="M494 193h36"/>
+    </g>
+    <g stroke="#507869" stroke-width="2.3" stroke-linejoin="round" fill="none">
+      <path d="M62 136h42a5 5 0 0 1 5 5v23a5 5 0 0 1-5 5H80l-9 8v-8h-9a5 5 0 0 1-5-5v-23a5 5 0 0 1 5-5Z"/>
+      <path d="M67 146h32m-32 9h23"/>
+      <path d="M592 139h38v30h-38z M600 149h22m-22 9h13"/>
+    </g>
+    <g text-anchor="middle" font-size="20" font-weight="bold">
+      <text x="83" y="209">Chinese</text><text x="83" y="233">comment</text>
+      <text x="610" y="209">Implicit offense</text><text x="610" y="233">detection</text>
+    </g>
+    <path d="M30 315h660" stroke="#d3ddd3"/>
+    <text x="30" y="341" font-size="15" fill="#52655a">Method schematic, redrawn from the paper description</text>
+  </g>
+</svg>
